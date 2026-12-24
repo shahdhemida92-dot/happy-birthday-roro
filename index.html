@@ -71,7 +71,7 @@ for(let i=0;i<28;i++){const s=document.createElement("span");s.className="f";s.t
 $("gift").onclick=()=>{$("gift").remove();scrollTo(0,0)};
 for(const [src,cap] of photos){
  const d=document.createElement("div");d.className="pol";
- d.innerHTML=`<div class="ph">📷<img src="${src}" alt="" onerror="this.remove()"><canvas width="320" height="240"></canvas></div><p>${cap}</p>`;
+ d.innerHTML=`<div class="ph">📷<img src="${src}" alt="""><canvas width="320" height="240"></canvas></div><p>${cap}</p>`;
  $("photos").append(d);
  const c=d.querySelector("canvas"),x=c.getContext("2d");
  x.fillStyle="#c77bb8";x.fillRect(0,0,320,240);x.fillStyle="#fff";x.font="28px Cairo,sans-serif";x.textAlign="center";x.fillText("اخربشيني · Scratch",160,125);
