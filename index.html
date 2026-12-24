@@ -65,7 +65,7 @@ input[type=range]{width:100%;accent-color:var(--hot);direction:ltr}
 <script>
 const $=id=>document.getElementById(id);
 // حطي هنا أسماء صورك وكلامها
-const photos=[["picture/1.jpeg","أحلى يوم · Best day"],["picture/2.jpeg","ضحكتنا · Our laugh"],["picture/3.jpeg","ذكرى حلوة · Sweet memory"],["picture/4.jpeg","أنا وإنتي · You & me"]];
+const photos=[["1.jpeg","أحلى يوم · Best day"],["2.jpeg","ضحكتنا · Our laugh"],["3.jpeg","ذكرى حلوة · Sweet memory"],["4.jpeg","أنا وإنتي · You & me"]];
 $("mail").onclick=()=>{$("mail").classList.add("hide");const g=$("gift");g.classList.remove("hide");
 for(let i=0;i<28;i++){const s=document.createElement("span");s.className="f";s.textContent=["🌸","🌻","🌷","🌼","🌹"][i%5];s.style.cssText=`top:0;left:${Math.random()*95}%;animation-delay:${-Math.random()*3}s`;g.append(s)}};
 $("gift").onclick=()=>{$("gift").remove();scrollTo(0,0)};
